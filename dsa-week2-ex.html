@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSA Week2 Exercise</title>
+  </head>
+  <body>
+    <script>
+      // dsa week2 exercise
+      // 1. Given an n-sided regular polygon n, return the total sum of internal angles (in degrees).
+      const sumPolygon = (n) => {
+        return (n - 2) * 180;
+      };
+      console.log("sum of polygon angles:", sumPolygon(5)); //540
+      // Time Complexity - O(1), fixed arithmetic operations
+
+      // 2. Create a function that takes the age in years and returns the age in days.
+      const calcAge = (age) => {
+        return age * 365;
+      };
+      console.log("age in days:", calcAge(56)); //20440
+      // Time Complexity - O(1), fixed arithmetic operations
+
+      // 3.Create a function that returns the number of frames shown in a given number of minutes for a certain FPS.
+      const frames =(minutes, fps)=> {
+        return minutes * 60 * fps;
+      }
+      console.log("frames:", frames(10, 1)); //600
+      // Time Complexity - O(1), fixed arithmetic operations
+
+      // 4. Create a function that returns true when num1 is equal to num2; otherwise return false.
+      const numbersEqual = (num1, num2) => {
+        return num1 == num2 ? true : false;
+      };
+      console.log("numbers are equal:", numbersEqual(3, 5)); //false
+      // Time Complexity - O(1), fixed comparison operations
+
+      // 5.Create a function that takes two arguments. Both arguments are integers, a and b. Return true if one of them is 10 or if their sum is 10.
+      const makesTen = (a, b) => {
+        return a === 10 || b === 10 || a + b === 10 ? true : false;
+      };
+      console.log("makes ten:", makesTen(10, 6));
+      // Time Complexity - O(1), fixed comparison and arithmetic operations
+    </script>
+  </body>
+</html>
